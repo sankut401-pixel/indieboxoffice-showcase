@@ -1,10 +1,17 @@
 # IndieBox Office Showcase
 
-👉 Built and deployed a production-style analytics platform for real-time Indian box office tracking.
+Built and deployed a production-style analytics platform for real-time Indian box office tracking.
 
-## Live Demo
+## At A Glance
 
-[https://indieboxoffice.in](https://indieboxoffice.in)
+- Product: Real-time Indian box office analytics platform
+- Platform: Public web product with admin-managed data workflows
+- Focus Areas: Collections, charts, filmographies, comparisons, editorial news
+- Stack: FastAPI, SQLite, SQLAlchemy, JavaScript, Render
+
+## Demo
+
+- Live product: [indieboxoffice.in](https://indieboxoffice.in)
 
 ## Overview
 
